@@ -5,14 +5,6 @@ The project is still in progress...
 ## Components and Technologies
 The project is composed of some services and UI backed by Spring and a couple of other frameworks. 
 
-## UI
-### Skills Questions
-Show form for input of skill and level.
-Show the questions with all the possible answers.
-### Check and Grade Answers
-Show grade, questions and correct answers.
-
-
 ## Spring Projects
 - Spring Framework -> http://projects.spring.io/spring-framework/
 - Spring Boot -> http://projects.spring.io/spring-boot/
